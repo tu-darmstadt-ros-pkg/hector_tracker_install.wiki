@@ -11,7 +11,16 @@ Hector Tracker Install provides all the default packages you need to get up and 
 
 However, additional packages may be installed to extend development. 
 
+This is currently implemented in the branch "optional_packages"
+
+1. Type
+`roscd`
+2. and then type:
+`git checkout optional_packages` to start working with additional packages. 
+
 ## Object Template Manager
+
+_Currently, the Object Template Manager is under reorganization to be less dependent from the original code._
 
 To install the Object Template Manager:
 
