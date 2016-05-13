@@ -16,10 +16,10 @@ However, additional packages may be installed to extend development.
 To install the Object Template Manager:
 
 1. Open a new terminal and type:
-> roscd
+`roscd`
 2. Merge the object_templates.rosinstall to the workspace with:
-> wstool merge ../optional/object_templates.rosinstall
+`wstool merge ../optional/object_templates.rosinstall`
 3. Update your workspace:
-> wstool update
+`wstool update`
 4. Build your workspace:
-> catkin build 
+`catkin build`
